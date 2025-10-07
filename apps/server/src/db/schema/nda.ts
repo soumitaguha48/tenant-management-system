@@ -1,0 +1,1 @@
+export { ndaDocument } from './tenant'
